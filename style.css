@@ -1,0 +1,40 @@
+.title{
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+#main{
+    text-align: center;
+    color: rgb(33, 38, 198);
+    background-color: rgb(255, 238, 4);
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.center { display: block; margin: 0 auto; }
+
+.subtitle { 
+    text-align: center; 
+    margin: 0 auto;
+    color: rgb(24, 207, 252);
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+}
+
+#navigateButton { 
+    display: block; 
+    margin: 0 auto; 
+    background-color: rgb(178, 93, 19);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    margin-top: 15px;
+    color: rgb(10, 29, 134);
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caleb Carey's Homepage</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="title">Welcome to My Website</h1>
+
+    <h3 class="subtitle">About me</h3>
+
+    <p id='main'> Hi everyone! My name is Caleb Carey. I am originally from California (near LA) 
+        and I am currently living in Boston as a student at Northeastern University. I am in my 
+        fifth year and I am studying Business Administration and Computer Science with a concentration 
+        in marketing. During my time at Northeastern, I have completed two marketing-centric co-ops and
+        one internship. The first internship was at a start-up data science consultancy where I worked on
+        various projects involving data analysis, visualization, market research, and client presentations.
+        My first official co-op was at a larger quantitative investment firm where I worked with the product 
+        marketing and marketing services teams. My most recent co-op focused on paid search marketing analytics
+        for a larger e-commerce company. <br> <br> Outside of school and work, one thing I am fairly passionate
+        about is Nintendo's Super Mario franchise. I have been playing Mario games since I was a kid and I am still
+        a very active consumer of pretty much everything Mario-related. I'm obsessed with all the game and play the
+        mobile game 'Mario Kart World Tour' during much of my free time. I've seen the movie more times then I'd 
+        like to admit, been to the Super Nintendo World theme park in LA even more then that, and I have a decent 
+        collection of Mario merch. I can go on
+        and on about Mario, but I'll stop here for now! </p>
+
+         <h3 class="subtitle">CHARACTERS FROM MARIO</h3>
+    <img class = "center"
+    src="https://mytrixtech.com/cdn/shop/articles/original_1024x1024.jpg?v=1678306904" 
+    alt="Mario" 
+    img-align="center"
+    />
+
+    <br>
+    <button id="navigateButton">Click here to hear more about my experience with Mario!</button>
+        <script>
+            const navigateButton = document.getElementById('navigateButton');
+            navigateButton.addEventListener('click', () => {
+            window.location.href = 'index2.html';
+            });
+        </script>
+
+    <footer id="footer">
+        <h4 style="display:inline-block; margin:0;">Caleb Carey's Contact Information</h4>
+        <br>
+        <a href="mailto:carey.ca@northeastern.edu">Email: carey.ca@northeastern.edu</a>
+        <span> | </span>
+        <a href="https://linkedin.com/in/calebcarey0225">LinkedIn Profile</a>
+    </footer>
+</body>
